@@ -1,0 +1,15 @@
+.wrap{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(fondo.webp);
+    background-size: cover;
+    background-position: center;
+
+
+    .wrap-texto{
+        color: azure;
+        text-align: center;
+        width: 50%;
